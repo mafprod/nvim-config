@@ -33,3 +33,11 @@ vim.keymap.set(
   "<cmd>setlocal spelllang=en<CR>",
   { noremap = true, silent = true }
 )
+
+-- Insert a shebang and keep insert mode open
+vim.keymap.set(
+  "n",
+  "<LocalLeader>b",
+  "i#!/usr/bin/env ",
+  { noremap = true, silent = true }
+)
